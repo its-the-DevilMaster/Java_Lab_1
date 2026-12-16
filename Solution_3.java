@@ -14,7 +14,7 @@ class Node {
     }
 }
 
-public class Main {
+public class Solution_3 {
 
     // Insert node after position P
     static Node addNode(Node head, int p, int x) {
